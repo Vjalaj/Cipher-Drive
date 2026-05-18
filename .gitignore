@@ -24,3 +24,9 @@ Thumbs.db
 # Data folder (optional - uncomment if you don't want to share data folder contents)
 # data/*
 # !data/.gitkeep
+
+# Runtime artifacts (do not commit)
+server.lock
+server.stop
+server.log
+connection_info.txt
